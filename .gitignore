@@ -32,3 +32,5 @@ settings.local.json
 
 # issue body written by scripts/sync-mulesoft.mjs (CI artifact, not committed)
 .github/mulesoft-sync-issue.md
+
+.sf/

@@ -822,6 +822,22 @@ export const content: ContentItem[] = [
   },
   {
     type: "video",
+    title: "Connect Claude to Salesforce with the Headless 360 MCP Server",
+    url: "https://www.youtube.com/watch?v=E-OrHDcuDko",
+    date: "2026-12-01T16:30:26.000Z",
+    source: "Salesforce",
+    description: "Connect Claude to your Salesforce org with the Headless 360 MCP Server: configure an External Client App, set up OAuth permissions, and add a custom connector in Claude.",
+  },
+  {
+    type: "video",
+    title: "Discover, Describe, Dispatch: The Headless 360 MCP Server in Action",
+    url: "https://www.youtube.com/watch?v=CHLMAkwi_T4",
+    date: "2026-12-01T16:30:33.000Z",
+    source: "Salesforce",
+    description: "Explore your Salesforce org and run admin tasks from Claude in natural language using the Discover, Describe, and Dispatch MCP tools, with named credentials as the example.",
+  },
+  {
+    type: "video",
     title: "Turn Any Agentforce Agent into a Voice Agent (Agent Script)",
     url: "https://www.youtube.com/watch?v=Wqe2als7sPY",
     date: "2026-10-20T13:00:24.000Z",
